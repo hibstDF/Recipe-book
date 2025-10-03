@@ -1,0 +1,36 @@
+.items-container{
+    display: flex;
+    gap: 1rem;
+}
+
+.items{
+    flex: 1fr;
+    border: 1px solid grey;
+    width:max-content;
+}
+
+@media (max-width){
+    .card{
+        width:80vw;
+        max-width: 400px;
+        overflow-wrap: break-word;
+        margin: 1rem;
+
+    }
+}
+
+@media (min-width: 768px) {
+    .card{
+    width: 45vw;
+    margin: 1rem;
+    display: inline-block;
+    font-family: sans-serif;
+    }
+}
+
+.card-body h3{
+    text-align: center;
+}
+.items h5{
+    text-align: center;
+}
